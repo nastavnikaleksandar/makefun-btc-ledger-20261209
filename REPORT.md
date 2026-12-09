@@ -57,13 +57,17 @@ Validation:
 - Evidence bundle SHA256:
   9d70bf7b3d96acffad71a83ff76f5e0370be3ff1ba58596df18e32588dcacfac.
 
-Submission-stage requirements remain intentionally incomplete:
-there is no public GitHub repository, remote, pushed commit or owner proof.
-No GitHub push, source-bundle wallet initialization, signature, wallet
-operation or Make.fun submission was performed. The local check identifies
-the source-bundle route as an alternative, but its documented init process
-requires a wallet keypair. Do not use or create one without the user's
-explicit request. Entry deadline shown by the check: 2026-12-11 12:00 UTC.
+Publication update (2026-12-09): the verified source and tests were published
+to the public GitHub repository
+https://github.com/nastavnikaleksandar/makefun-btc-ledger-20261209
+under the authenticated GitHub login nastavnikaleksandar. Seven published
+files were fetched back and matched byte-for-byte with the local verified
+workspace. The repository was created after the competition opened. The
+site-side checks for ownership, repository age, pushed commit and duplicate
+entry remain authoritative at submission and are not represented here as
+server-confirmed. No Make.fun submission, wallet initialization, signature,
+wallet operation, funding or transaction was performed. Entry deadline:
+2026-12-11 12:00 UTC.
 
 The local process grader runs unisolated on this host and has no image digest;
 the server-side intake and grading checks remain authoritative.
