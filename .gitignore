@@ -1,0 +1,9 @@
+.research-kit/
+start-agent.sh
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+grade*.json
+*.log
+copilot-session-*.md
