@@ -41,8 +41,10 @@ grading only; it did not edit the source after that re-authoring.
 Validation:
 - Python 3.13.18: 9/9 unit tests passed.
 - Official Make.fun local check: ok=true; no failed local/transcript checks.
-- Transcript reproduction: 351/424 counted lines = 82.7830188% authored,
-  above the required 30%; 0 pasted lines.
+- Transcript reproduction at the initial final-grade run: 351/424 counted lines = 82.7830188% authored,
+  above the required 30%; 0 pasted lines. The post-publication pre-submit check,
+  with the expanded report included in the snapshot, counted 351/455 lines = 77.1%;
+  still above the required 30%, with 0 pasted lines.
 - Usage/cost: 30 records, 30 priced, 0 unpriced, 0 partial; computed model
   cost $0.045913. Two records trigger inconsistent_usage_lines, so
   efficiency_eligible=false. Do not alter the original transcript to hide this.
